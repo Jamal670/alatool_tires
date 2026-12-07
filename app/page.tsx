@@ -22,8 +22,8 @@ export default function Home() {
         className="cs-logo"
         src="/logo.png"
         alt="Alatool Tires"
-        width={220}
-        height={68}
+        width={600}
+        height={185}
         priority
       />
       <h1 className="cs-title">Genuine Tyres, Just a Click Away</h1>
